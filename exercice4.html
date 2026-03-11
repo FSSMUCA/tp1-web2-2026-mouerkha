@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercice 4 — prompt / alert / confirm</title>
+  </head>
+  <body>
+    <h1>Exercice 4 — prompt / alert / confirm</h1>
+  
+
+    <script>
+      let prenom = "Mobarak";
+      let age    = 20;
+
+      age = Number(age);
+
+      let anneeNaissance = 2025 - age;
+
+      alert(`Bonjour ${prenom} ! Vous êtes né(e) vers ${anneeNaissance}.`);
+
+      let afficher = confirm("Afficher dans la console ?");
+
+      if (afficher) {
+        console.log("Prénom :", prenom);
+        console.log("Âge :", age);
+        console.log("Année de naissance :", anneeNaissance);
+      }
+    </script>
+  </body>
+</html>
